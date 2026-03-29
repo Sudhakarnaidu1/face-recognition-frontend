@@ -1,0 +1,230 @@
+/* 
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.formLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #2d3748;
+  font-family: var(--font-geist-sans);
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 0.75rem 0.75rem 2.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  color: #2d3748;
+  background: #edf2f7;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #5DADE2;
+  box-shadow: 0 0 0 3px rgba(93, 173, 226, 0.1);
+}
+
+.inputIcon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #a0aec0;
+}
+
+.formMessage {
+  font-size: 0.75rem;
+  color: #e53e3e;
+}
+
+.submitButton,
+.switchButton {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-family: var(--font-geist-sans);
+  cursor: pointer;
+}
+
+.submitButton {
+  background: #5DADE2;
+  color: white;
+  border: none;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #4682b4;
+}
+
+.switchButton {
+  background: #edf2f7;
+  color: #2d3748;
+  border: 1px solid #e2e8f0;
+}
+
+.switchButton:hover {
+  background: #e2e8f0;
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+} */
+
+/* src/components/auth/signup-form.module.css */
+
+/* Tab container */
+.tabContainer {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+/* Tab list (flex container for tabs) */
+.tabList {
+  display: flex;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f9fafb; /* Neutral background */
+}
+
+/* Individual tab */
+.tab {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 16px;
+  font-weight: 500;
+  color: #4b5563; /* Neutral text */
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+/* Active tab */
+.tabActive {
+  background-color: #5DADE2; /* Primary color */
+  color: #ffffff; /* White text for contrast */
+  box-shadow: inset 0 -2px 0 #3b82f6; /* Subtle bottom highlight */
+}
+
+/* Hover effect for inactive tabs */
+.tab:not(.tabActive):hover {
+  background-color: #f0f8ff; /* Light blue hover */
+  color: #1f2937; /* Darker text */
+}
+
+/* Responsive: Stack tabs on small screens */
+@media (max-width: 640px) {
+  .tabList {
+    flex-direction: column;
+    border-radius: 6px;
+  }
+
+  .tab {
+    padding: 0.75rem;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .tab:last-child {
+    border-bottom: none;
+  }
+
+  .tabActive {
+    box-shadow: none; /* Remove bottom highlight on mobile */
+  }
+}
+
+/* Existing styles (for reference, ensure compatibility) */
+.formContainer {
+  width: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.formItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 2.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #1f2937;
+}
+
+.inputIcon {
+  position: absolute;
+  top: 50%;
+  left: 0.75rem;
+  transform: translateY(-50%);
+  color: #6b7280;
+}
+
+.formMessage {
+  font-size: 12px;
+  color: #ef4444;
+}
+
+.submitButton {
+  padding: 0.75rem;
+  background-color: #5DADE2;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submitButton:hover {
+  background-color: #3b82f6;
+}
+
+.submitButton:disabled {
+  background-color: #d1d5db;
+  cursor: not-allowed;
+}
